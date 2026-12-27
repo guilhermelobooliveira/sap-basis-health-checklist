@@ -1,0 +1,3 @@
+# Checklist didático
+
+Projeto educacional.
