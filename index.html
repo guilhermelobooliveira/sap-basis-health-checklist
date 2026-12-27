@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Checklist didático e interativo para organizar uma revisão de saúde SAP Basis, sem conexão ao SAP.">
+  <title>Checklist didático SAP Basis</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app-core.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Checklist SAP Basis, início"><span class="brand-mark" aria-hidden="true">B</span><span>Basis · Health Check</span></a>
+      <span class="demo-label">DEMONSTRAÇÃO DIDÁTICA</span>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Ferramenta local de organização</p>
+      <h1 id="page-title">Checklist de health check SAP Basis</h1>
+      <p class="lead">Uma lista de apoio para registrar uma revisão operacional. Marque o andamento e anote apenas informações apropriadas para este dispositivo.</p>
+      <div class="notice" role="note"><strong>Sem conexão com SAP.</strong> Este projeto não consulta sistemas, executa comandos, valida resultados nem envia dados para um servidor. Use somente procedimentos e critérios autorizados para o seu ambiente.</div>
+    </section>
+
+    <section class="progress-panel" aria-labelledby="progress-title">
+      <div class="progress-top"><div><h2 id="progress-title">Progresso</h2><p id="progress-summary" aria-live="polite">Carregando checklist…</p></div><button id="reset-button" class="button button-secondary" type="button">Limpar checklist</button></div>
+      <div class="progress-track" role="progressbar" aria-label="Itens concluídos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill" class="progress-fill"></div></div>
+      <div class="stats" aria-live="polite"><span id="stat-done">0 concluídos</span><span id="stat-running">0 em andamento</span><span id="stat-open">0 pendentes</span><span id="stat-na">0 não aplicáveis</span></div>
+    </section>
+
+    <section class="controls" aria-label="Filtros do checklist">
+      <label class="search-label" for="search-input">Buscar item<input id="search-input" type="search" placeholder="Ex.: backup, jobs, certificados" autocomplete="off"></label>
+      <label class="filter-label" for="category-filter">Categoria<select id="category-filter"><option value="all">Todas as categorias</option></select></label>
+    </section>
+
+    <div id="checklist" class="checklist" aria-live="polite"></div>
+    <p id="empty-state" class="empty-state" hidden>Nenhum item corresponde aos filtros. Tente outro termo ou categoria.</p>
+
+    <section class="caution" aria-labelledby="caution-title">
+      <h2 id="caution-title">Antes de usar</h2>
+      <ul>
+        <li>O roteiro é genérico: aplicabilidade, prioridade, limites e interpretação dependem do sistema e da rotina aprovados.</li>
+        <li>Não é procedimento operacional, plano de mudança, diagnóstico, recomendação de correção ou substituto de documentação, supervisão e autorização.</li>
+        <li>Não registre nomes, dados de clientes, endereços, identificadores reais, capturas de tela, credenciais, tokens, chaves ou informações confidenciais.</li>
+        <li>As observações ficam no armazenamento local deste navegador/dispositivo; podem ser perdidas ao limpar os dados do navegador e não são criptografadas por este aplicativo.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Projeto independente, aberto e educacional. <strong>Desenvolvido com assistência de inteligência artificial (IA).</strong></p><p>Não afiliado nem endossado pela SAP SE.</p></div></footer>
+</body>
+</html>
